@@ -12,7 +12,7 @@ To write a Python program that creates a **Student** class with a **default cons
 
 ## 🧾 Program
 
-Add code here
+
 
 ## Output
 
